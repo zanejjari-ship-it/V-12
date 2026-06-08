@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Watch Your Medicinal Drugs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="poster" aria-label="Watch Your Medicinal Drugs dashboard">
+      <header class="hero-block">
+        <div class="rule rule-top"></div>
+        <h1><span>WATCH YOUR</span><strong>MEDICINAL DRUGS</strong></h1>
+        <div class="rule rule-mid"></div>
+        <h2>The <em>adverse events</em><br/>and medicinal drugs</h2>
+        <div class="intro-copy">
+          <p>An adverse event is a side effect occurring with a medicinal product.</p>
+          <p>A vigilance case is the information provided by a source to describe suspected adverse events related to the use of one or more medicinal products in an individual patient at a particular point in time.</p>
+          <p>To support post-marketing safety surveillance, the US Food and Drug Administration collects vigilance cases for marketed medicinal products in the US.</p>
+          <p>However, there is no certainty that the reported event was caused by the product. Causality should be assessed by healthcare professionals.</p>
+        </div>
+      </header>
+
+      <section class="control-card" aria-label="Interactive controls">
+        <div class="control-title">
+          <span>Explore the latest openFDA / FAERS snapshot</span>
+          <button id="refreshBtn" class="refresh-btn" type="button">Refresh view</button>
+        </div>
+        <div class="controls-grid">
+          <label>
+            Search
+            <input id="searchInput" type="search" placeholder="Search ingredient, event, body system, country..." />
+          </label>
+          <label>
+            Active ingredient
+            <select id="ingredientFilter"><option value="All">All ingredients</option></select>
+          </label>
+          <label>
+            Body system
+            <select id="systemFilter"><option value="All">All body systems</option></select>
+          </label>
+          <label>
+            Country
+            <select id="countryFilter"><option value="All">All countries</option></select>
+          </label>
+          <button id="resetBtn" class="outline-btn" type="button">Reset filters</button>
+        </div>
+        <p id="statusText" class="status-text">Loading dashboard data...</p>
+      </section>
+
+      <section class="metric-strip" aria-label="Summary metrics">
+        <div class="metric"><span>Reports</span><strong id="metricReports">-</strong></div>
+        <div class="metric"><span>Top products</span><strong id="metricIngredients">-</strong></div>
+        <div class="metric"><span>Countries</span><strong id="metricCountries">-</strong></div>
+        <div class="metric"><span>Reaction terms</span><strong id="metricReactions">-</strong></div>
+      </section>
+
+      <section class="viz-section body-system-section">
+        <h3>Body Systems</h3>
+        <p class="section-note">Dots show how strongly each active ingredient is associated with each body-system group in the current dashboard dataset.</p>
+        <div class="matrix-wrap">
+          <div id="bodyMatrix" class="body-matrix" aria-label="Body systems matrix"></div>
+        </div>
+      </section>
+
+      <section class="viz-section scatter-section">
+        <h3>Adverse Events</h3>
+        <div id="eventScatter" class="scatter-chart"></div>
+      </section>
+
+      <section class="viz-section map-section">
+        <h3>Countries of Incidence</h3>
+        <div id="countryMap" class="map-panel"></div>
+      </section>
+
+      <section class="viz-section age-section">
+        <h3>Ages and Genders</h3>
+        <div id="ageGenderChart" class="age-chart"></div>
+      </section>
+
+      <section class="table-section" aria-label="Searchable dashboard table">
+        <div class="table-title-row">
+          <h3>Vigilance Case Detail Table</h3>
+          <button id="downloadCsvBtn" class="outline-btn" type="button">Download visible rows</button>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Active ingredient</th>
+                <th>Body system</th>
+                <th>Adverse event / reaction</th>
+                <th>Country</th>
+                <th>Reports</th>
+                <th>Signal score</th>
+              </tr>
+            </thead>
+            <tbody id="detailTable"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="poster-footer">
+        <div class="fda-badge">FDA</div>
+        <div>
+          <strong>Source: FDA Adverse Event Reporting System via openFDA</strong><br/>
+          <span id="sourceNote">Latest available public FAERS snapshot. Validated trade names only / primary and secondary suspected drugs where available.</span><br/>
+          <span>Reports are safety signals and do not prove causality or true incidence rates.</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

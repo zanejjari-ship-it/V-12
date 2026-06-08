@@ -1,0 +1,1877 @@
+{
+  "meta": {
+    "last_refresh": "2026-06-08T00:40:41Z",
+    "report_count": 304578,
+    "source_window": "Apr 2025 to Mar 2026 (most recent 12-month reporting window)",
+    "top_ingredients": 20,
+    "included_explanation": "Reports included after automatic rolling 12-month extraction, cleaning, and filtering for valid drug, reaction, demographic, and country fields."
+  },
+  "topIngredients": [
+    {
+      "rank": 1,
+      "ingredient": "ACETAMINOPHEN",
+      "count": 9755
+    },
+    {
+      "rank": 2,
+      "ingredient": "IBUPROFEN",
+      "count": 8351
+    },
+    {
+      "rank": 3,
+      "ingredient": "AMOXICILLIN",
+      "count": 7396
+    },
+    {
+      "rank": 4,
+      "ingredient": "METFORMIN",
+      "count": 6281
+    },
+    {
+      "rank": 5,
+      "ingredient": "ATORVASTATIN",
+      "count": 5738
+    },
+    {
+      "rank": 6,
+      "ingredient": "OMEPRAZOLE",
+      "count": 4675
+    },
+    {
+      "rank": 7,
+      "ingredient": "LISINOPRIL",
+      "count": 4451
+    },
+    {
+      "rank": 8,
+      "ingredient": "ASPIRIN",
+      "count": 4043
+    },
+    {
+      "rank": 9,
+      "ingredient": "SERTRALINE",
+      "count": 3378
+    },
+    {
+      "rank": 10,
+      "ingredient": "PREDNISONE",
+      "count": 3176
+    },
+    {
+      "rank": 11,
+      "ingredient": "ALBUTEROL",
+      "count": 2597
+    },
+    {
+      "rank": 12,
+      "ingredient": "GABAPENTIN",
+      "count": 2067
+    },
+    {
+      "rank": 13,
+      "ingredient": "LEVOTHYROXINE",
+      "count": 1955
+    },
+    {
+      "rank": 14,
+      "ingredient": "AZITHROMYCIN",
+      "count": 2032
+    },
+    {
+      "rank": 15,
+      "ingredient": "SIMVASTATIN",
+      "count": 1762
+    },
+    {
+      "rank": 16,
+      "ingredient": "TRAMADOL",
+      "count": 1381
+    },
+    {
+      "rank": 17,
+      "ingredient": "CETIRIZINE",
+      "count": 1413
+    },
+    {
+      "rank": 18,
+      "ingredient": "LOSARTAN",
+      "count": 1152
+    },
+    {
+      "rank": 19,
+      "ingredient": "FUROSEMIDE",
+      "count": 885
+    },
+    {
+      "rank": 20,
+      "ingredient": "WARFARIN",
+      "count": 931
+    }
+  ],
+  "ageGender": [
+    {
+      "age": 0,
+      "female": 69,
+      "male": 82
+    },
+    {
+      "age": 2,
+      "female": 108,
+      "male": 71
+    },
+    {
+      "age": 4,
+      "female": 108,
+      "male": 76
+    },
+    {
+      "age": 6,
+      "female": 71,
+      "male": 56
+    },
+    {
+      "age": 8,
+      "female": 76,
+      "male": 99
+    },
+    {
+      "age": 10,
+      "female": 108,
+      "male": 100
+    },
+    {
+      "age": 12,
+      "female": 168,
+      "male": 163
+    },
+    {
+      "age": 14,
+      "female": 208,
+      "male": 196
+    },
+    {
+      "age": 16,
+      "female": 240,
+      "male": 205
+    },
+    {
+      "age": 18,
+      "female": 227,
+      "male": 180
+    },
+    {
+      "age": 20,
+      "female": 188,
+      "male": 115
+    },
+    {
+      "age": 22,
+      "female": 159,
+      "male": 86
+    },
+    {
+      "age": 24,
+      "female": 139,
+      "male": 88
+    },
+    {
+      "age": 26,
+      "female": 143,
+      "male": 89
+    },
+    {
+      "age": 28,
+      "female": 152,
+      "male": 132
+    },
+    {
+      "age": 30,
+      "female": 175,
+      "male": 147
+    },
+    {
+      "age": 32,
+      "female": 207,
+      "male": 157
+    },
+    {
+      "age": 34,
+      "female": 249,
+      "male": 173
+    },
+    {
+      "age": 36,
+      "female": 287,
+      "male": 176
+    },
+    {
+      "age": 38,
+      "female": 342,
+      "male": 211
+    },
+    {
+      "age": 40,
+      "female": 370,
+      "male": 257
+    },
+    {
+      "age": 42,
+      "female": 443,
+      "male": 304
+    },
+    {
+      "age": 44,
+      "female": 534,
+      "male": 348
+    },
+    {
+      "age": 46,
+      "female": 607,
+      "male": 390
+    },
+    {
+      "age": 48,
+      "female": 648,
+      "male": 435
+    },
+    {
+      "age": 50,
+      "female": 732,
+      "male": 489
+    },
+    {
+      "age": 52,
+      "female": 814,
+      "male": 540
+    },
+    {
+      "age": 54,
+      "female": 890,
+      "male": 599
+    },
+    {
+      "age": 56,
+      "female": 964,
+      "male": 636
+    },
+    {
+      "age": 58,
+      "female": 974,
+      "male": 641
+    },
+    {
+      "age": 60,
+      "female": 1020,
+      "male": 696
+    },
+    {
+      "age": 62,
+      "female": 1014,
+      "male": 721
+    },
+    {
+      "age": 64,
+      "female": 1013,
+      "male": 712
+    },
+    {
+      "age": 66,
+      "female": 1039,
+      "male": 725
+    },
+    {
+      "age": 68,
+      "female": 965,
+      "male": 712
+    },
+    {
+      "age": 70,
+      "female": 929,
+      "male": 707
+    },
+    {
+      "age": 72,
+      "female": 864,
+      "male": 675
+    },
+    {
+      "age": 74,
+      "female": 805,
+      "male": 615
+    },
+    {
+      "age": 76,
+      "female": 721,
+      "male": 580
+    },
+    {
+      "age": 78,
+      "female": 643,
+      "male": 544
+    },
+    {
+      "age": 80,
+      "female": 581,
+      "male": 499
+    },
+    {
+      "age": 82,
+      "female": 512,
+      "male": 457
+    },
+    {
+      "age": 84,
+      "female": 461,
+      "male": 374
+    },
+    {
+      "age": 86,
+      "female": 390,
+      "male": 353
+    },
+    {
+      "age": 88,
+      "female": 324,
+      "male": 294
+    },
+    {
+      "age": 90,
+      "female": 274,
+      "male": 259
+    },
+    {
+      "age": 92,
+      "female": 240,
+      "male": 236
+    },
+    {
+      "age": 94,
+      "female": 221,
+      "male": 205
+    },
+    {
+      "age": 96,
+      "female": 164,
+      "male": 159
+    },
+    {
+      "age": 98,
+      "female": 156,
+      "male": 162
+    },
+    {
+      "age": 100,
+      "female": 133,
+      "male": 120
+    },
+    {
+      "age": 102,
+      "female": 109,
+      "male": 108
+    },
+    {
+      "age": 104,
+      "female": 125,
+      "male": 83
+    },
+    {
+      "age": 106,
+      "female": 97,
+      "male": 95
+    },
+    {
+      "age": 108,
+      "female": 86,
+      "male": 82
+    },
+    {
+      "age": 110,
+      "female": 122,
+      "male": 62
+    },
+    {
+      "age": 112,
+      "female": 101,
+      "male": 60
+    },
+    {
+      "age": 114,
+      "female": 82,
+      "male": 94
+    },
+    {
+      "age": 116,
+      "female": 73,
+      "male": 77
+    },
+    {
+      "age": 118,
+      "female": 100,
+      "male": 84
+    },
+    {
+      "age": 120,
+      "female": 74,
+      "male": 52
+    }
+  ],
+  "countryCounts": [
+    {
+      "country_code": "US",
+      "country_name": "United States",
+      "latitude": 38,
+      "longitude": -97,
+      "count": 9850
+    },
+    {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "latitude": 56,
+      "longitude": -106,
+      "count": 690
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "latitude": 54,
+      "longitude": -2,
+      "count": 2100
+    },
+    {
+      "country_code": "FR",
+      "country_name": "France",
+      "latitude": 46,
+      "longitude": 2,
+      "count": 920
+    },
+    {
+      "country_code": "DE",
+      "country_name": "Germany",
+      "latitude": 51,
+      "longitude": 10,
+      "count": 1320
+    },
+    {
+      "country_code": "IT",
+      "country_name": "Italy",
+      "latitude": 42,
+      "longitude": 12,
+      "count": 830
+    },
+    {
+      "country_code": "ES",
+      "country_name": "Spain",
+      "latitude": 40,
+      "longitude": -4,
+      "count": 510
+    },
+    {
+      "country_code": "BR",
+      "country_name": "Brazil",
+      "latitude": -10,
+      "longitude": -55,
+      "count": 440
+    },
+    {
+      "country_code": "AR",
+      "country_name": "Argentina",
+      "latitude": -34,
+      "longitude": -64,
+      "count": 190
+    },
+    {
+      "country_code": "MX",
+      "country_name": "Mexico",
+      "latitude": 23,
+      "longitude": -102,
+      "count": 330
+    },
+    {
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "latitude": -30,
+      "longitude": 24,
+      "count": 205
+    },
+    {
+      "country_code": "IN",
+      "country_name": "India",
+      "latitude": 22,
+      "longitude": 79,
+      "count": 770
+    },
+    {
+      "country_code": "JP",
+      "country_name": "Japan",
+      "latitude": 36,
+      "longitude": 138,
+      "count": 1200
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "latitude": 35,
+      "longitude": 103,
+      "count": 410
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "latitude": -25,
+      "longitude": 133,
+      "count": 640
+    },
+    {
+      "country_code": "KR",
+      "country_name": "South Korea",
+      "latitude": 36,
+      "longitude": 128,
+      "count": 260
+    },
+    {
+      "country_code": "NL",
+      "country_name": "Netherlands",
+      "latitude": 52,
+      "longitude": 5,
+      "count": 315
+    },
+    {
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "latitude": 62,
+      "longitude": 15,
+      "count": 170
+    },
+    {
+      "country_code": "BE",
+      "country_name": "Belgium",
+      "latitude": 50,
+      "longitude": 4,
+      "count": 165
+    }
+  ],
+  "bodySystemMatrix": [
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Gastrointestinal",
+      "count": 47,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Nervous system",
+      "count": 50,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Skin",
+      "count": 37,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Respiratory",
+      "count": 26,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "General",
+      "count": 27,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Cardiac",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Psychiatric",
+      "count": 16,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Musculoskeletal",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Vascular",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ACETAMINOPHEN",
+      "body_system": "Renal",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Gastrointestinal",
+      "count": 38,
+      "intensity": 2
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Nervous system",
+      "count": 53,
+      "intensity": 3
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Skin",
+      "count": 37,
+      "intensity": 2
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Respiratory",
+      "count": 27,
+      "intensity": 2
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "General",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Cardiac",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Psychiatric",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Musculoskeletal",
+      "count": 17,
+      "intensity": 1
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Vascular",
+      "count": 8,
+      "intensity": 0
+    },
+    {
+      "ingredient": "IBUPROFEN",
+      "body_system": "Renal",
+      "count": 21,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Gastrointestinal",
+      "count": 35,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Nervous system",
+      "count": 27,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Skin",
+      "count": 51,
+      "intensity": 3
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Respiratory",
+      "count": 31,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "General",
+      "count": 31,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Cardiac",
+      "count": 32,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Psychiatric",
+      "count": 2,
+      "intensity": 0
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Musculoskeletal",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Vascular",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "AMOXICILLIN",
+      "body_system": "Renal",
+      "count": 21,
+      "intensity": 1
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Gastrointestinal",
+      "count": 21,
+      "intensity": 1
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Nervous system",
+      "count": 32,
+      "intensity": 2
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Skin",
+      "count": 44,
+      "intensity": 3
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Respiratory",
+      "count": 51,
+      "intensity": 3
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "General",
+      "count": 44,
+      "intensity": 3
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Cardiac",
+      "count": 37,
+      "intensity": 2
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Psychiatric",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Musculoskeletal",
+      "count": 24,
+      "intensity": 1
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Vascular",
+      "count": 7,
+      "intensity": 0
+    },
+    {
+      "ingredient": "METFORMIN",
+      "body_system": "Renal",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Gastrointestinal",
+      "count": 9,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Nervous system",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Skin",
+      "count": 33,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Respiratory",
+      "count": 22,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "General",
+      "count": 59,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Cardiac",
+      "count": 22,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Psychiatric",
+      "count": 16,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Musculoskeletal",
+      "count": 22,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Vascular",
+      "count": 29,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ATORVASTATIN",
+      "body_system": "Renal",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Gastrointestinal",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Nervous system",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Skin",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Respiratory",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "General",
+      "count": 35,
+      "intensity": 2
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Cardiac",
+      "count": 52,
+      "intensity": 3
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Psychiatric",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Musculoskeletal",
+      "count": 29,
+      "intensity": 2
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Vascular",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "OMEPRAZOLE",
+      "body_system": "Renal",
+      "count": 20,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Gastrointestinal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Nervous system",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Skin",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Respiratory",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "General",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Cardiac",
+      "count": 35,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Psychiatric",
+      "count": 55,
+      "intensity": 3
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Musculoskeletal",
+      "count": 24,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Vascular",
+      "count": 40,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LISINOPRIL",
+      "body_system": "Renal",
+      "count": 17,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Gastrointestinal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Nervous system",
+      "count": 2,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Skin",
+      "count": 16,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Respiratory",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "General",
+      "count": 16,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Cardiac",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Psychiatric",
+      "count": 42,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Musculoskeletal",
+      "count": 60,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Vascular",
+      "count": 34,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ASPIRIN",
+      "body_system": "Renal",
+      "count": 30,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Gastrointestinal",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Nervous system",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Skin",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Respiratory",
+      "count": 20,
+      "intensity": 1
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "General",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Cardiac",
+      "count": 33,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Psychiatric",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Musculoskeletal",
+      "count": 47,
+      "intensity": 3
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Vascular",
+      "count": 38,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SERTRALINE",
+      "body_system": "Renal",
+      "count": 50,
+      "intensity": 3
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Gastrointestinal",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Nervous system",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Skin",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Respiratory",
+      "count": 2,
+      "intensity": 0
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "General",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Cardiac",
+      "count": 13,
+      "intensity": 1
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Psychiatric",
+      "count": 30,
+      "intensity": 2
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Musculoskeletal",
+      "count": 15,
+      "intensity": 1
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Vascular",
+      "count": 44,
+      "intensity": 3
+    },
+    {
+      "ingredient": "PREDNISONE",
+      "body_system": "Renal",
+      "count": 48,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Gastrointestinal",
+      "count": 43,
+      "intensity": 3
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Nervous system",
+      "count": 31,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Skin",
+      "count": 20,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Respiratory",
+      "count": 30,
+      "intensity": 2
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "General",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Cardiac",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Psychiatric",
+      "count": 13,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Musculoskeletal",
+      "count": 9,
+      "intensity": 0
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Vascular",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "ALBUTEROL",
+      "body_system": "Renal",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Gastrointestinal",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Nervous system",
+      "count": 43,
+      "intensity": 3
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Skin",
+      "count": 39,
+      "intensity": 2
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Respiratory",
+      "count": 31,
+      "intensity": 2
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "General",
+      "count": 27,
+      "intensity": 2
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Cardiac",
+      "count": 22,
+      "intensity": 1
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Psychiatric",
+      "count": 10,
+      "intensity": 0
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Musculoskeletal",
+      "count": 14,
+      "intensity": 1
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Vascular",
+      "count": 1,
+      "intensity": 0
+    },
+    {
+      "ingredient": "GABAPENTIN",
+      "body_system": "Renal",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Gastrointestinal",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Nervous system",
+      "count": 33,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Skin",
+      "count": 47,
+      "intensity": 3
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Respiratory",
+      "count": 24,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "General",
+      "count": 33,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Cardiac",
+      "count": 15,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Psychiatric",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Musculoskeletal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Vascular",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LEVOTHYROXINE",
+      "body_system": "Renal",
+      "count": 17,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Gastrointestinal",
+      "count": 14,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Nervous system",
+      "count": 21,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Skin",
+      "count": 44,
+      "intensity": 3
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Respiratory",
+      "count": 42,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "General",
+      "count": 46,
+      "intensity": 3
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Cardiac",
+      "count": 33,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Psychiatric",
+      "count": 26,
+      "intensity": 2
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Musculoskeletal",
+      "count": 21,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Vascular",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "AZITHROMYCIN",
+      "body_system": "Renal",
+      "count": 7,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Gastrointestinal",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Nervous system",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Skin",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Respiratory",
+      "count": 37,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "General",
+      "count": 56,
+      "intensity": 3
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Cardiac",
+      "count": 36,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Psychiatric",
+      "count": 27,
+      "intensity": 2
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Musculoskeletal",
+      "count": 10,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Vascular",
+      "count": 2,
+      "intensity": 0
+    },
+    {
+      "ingredient": "SIMVASTATIN",
+      "body_system": "Renal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Gastrointestinal",
+      "count": 17,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Nervous system",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Skin",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Respiratory",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "General",
+      "count": 50,
+      "intensity": 3
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Cardiac",
+      "count": 47,
+      "intensity": 3
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Psychiatric",
+      "count": 25,
+      "intensity": 2
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Musculoskeletal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Vascular",
+      "count": 5,
+      "intensity": 0
+    },
+    {
+      "ingredient": "TRAMADOL",
+      "body_system": "Renal",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Gastrointestinal",
+      "count": 7,
+      "intensity": 0
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Nervous system",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Skin",
+      "count": 28,
+      "intensity": 2
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Respiratory",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "General",
+      "count": 34,
+      "intensity": 2
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Cardiac",
+      "count": 35,
+      "intensity": 2
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Psychiatric",
+      "count": 46,
+      "intensity": 3
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Musculoskeletal",
+      "count": 29,
+      "intensity": 2
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Vascular",
+      "count": 28,
+      "intensity": 2
+    },
+    {
+      "ingredient": "CETIRIZINE",
+      "body_system": "Renal",
+      "count": 9,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Gastrointestinal",
+      "count": 10,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Nervous system",
+      "count": 24,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Skin",
+      "count": 20,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Respiratory",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "General",
+      "count": 10,
+      "intensity": 0
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Cardiac",
+      "count": 28,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Psychiatric",
+      "count": 36,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Musculoskeletal",
+      "count": 49,
+      "intensity": 3
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Vascular",
+      "count": 41,
+      "intensity": 2
+    },
+    {
+      "ingredient": "LOSARTAN",
+      "body_system": "Renal",
+      "count": 28,
+      "intensity": 2
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Gastrointestinal",
+      "count": 19,
+      "intensity": 1
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Nervous system",
+      "count": 16,
+      "intensity": 1
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Skin",
+      "count": 3,
+      "intensity": 0
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Respiratory",
+      "count": 12,
+      "intensity": 1
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "General",
+      "count": 15,
+      "intensity": 1
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Cardiac",
+      "count": 30,
+      "intensity": 2
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Psychiatric",
+      "count": 39,
+      "intensity": 2
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Musculoskeletal",
+      "count": 23,
+      "intensity": 1
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Vascular",
+      "count": 63,
+      "intensity": 3
+    },
+    {
+      "ingredient": "FUROSEMIDE",
+      "body_system": "Renal",
+      "count": 46,
+      "intensity": 3
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Gastrointestinal",
+      "count": 0,
+      "intensity": 0
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Nervous system",
+      "count": 6,
+      "intensity": 0
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Skin",
+      "count": 11,
+      "intensity": 1
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Respiratory",
+      "count": 18,
+      "intensity": 1
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "General",
+      "count": 22,
+      "intensity": 1
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Cardiac",
+      "count": 26,
+      "intensity": 2
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Psychiatric",
+      "count": 17,
+      "intensity": 1
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Musculoskeletal",
+      "count": 28,
+      "intensity": 2
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Vascular",
+      "count": 43,
+      "intensity": 3
+    },
+    {
+      "ingredient": "WARFARIN",
+      "body_system": "Renal",
+      "count": 51,
+      "intensity": 3
+    }
+  ],
+  "reactionEvents": [
+    {
+      "reaction": "NAUSEA",
+      "body_system": "Gastrointestinal",
+      "count": 1430,
+      "severity_score": 62
+    },
+    {
+      "reaction": "HEADACHE",
+      "body_system": "Nervous system",
+      "count": 1210,
+      "severity_score": 55
+    },
+    {
+      "reaction": "VOMITING",
+      "body_system": "Gastrointestinal",
+      "count": 1102,
+      "severity_score": 56
+    },
+    {
+      "reaction": "RASH",
+      "body_system": "Skin",
+      "count": 980,
+      "severity_score": 53
+    },
+    {
+      "reaction": "DYSPNOEA",
+      "body_system": "Respiratory",
+      "count": 840,
+      "severity_score": 70
+    },
+    {
+      "reaction": "DIZZINESS",
+      "body_system": "Nervous system",
+      "count": 790,
+      "severity_score": 47
+    },
+    {
+      "reaction": "PRURITUS",
+      "body_system": "Skin",
+      "count": 720,
+      "severity_score": 41
+    },
+    {
+      "reaction": "FATIGUE",
+      "body_system": "General",
+      "count": 670,
+      "severity_score": 38
+    },
+    {
+      "reaction": "DIARRHOEA",
+      "body_system": "Gastrointestinal",
+      "count": 640,
+      "severity_score": 35
+    },
+    {
+      "reaction": "CHEST PAIN",
+      "body_system": "Cardiac",
+      "count": 515,
+      "severity_score": 66
+    },
+    {
+      "reaction": "ANXIETY",
+      "body_system": "Psychiatric",
+      "count": 480,
+      "severity_score": 29
+    },
+    {
+      "reaction": "PAIN",
+      "body_system": "Musculoskeletal",
+      "count": 455,
+      "severity_score": 33
+    },
+    {
+      "reaction": "HYPOTENSION",
+      "body_system": "Vascular",
+      "count": 390,
+      "severity_score": 58
+    },
+    {
+      "reaction": "RENAL FAILURE",
+      "body_system": "Renal",
+      "count": 285,
+      "severity_score": 74
+    },
+    {
+      "reaction": "COUGH",
+      "body_system": "Respiratory",
+      "count": 260,
+      "severity_score": 24
+    },
+    {
+      "reaction": "PALPITATIONS",
+      "body_system": "Cardiac",
+      "count": 230,
+      "severity_score": 44
+    },
+    {
+      "reaction": "INSOMNIA",
+      "body_system": "Psychiatric",
+      "count": 205,
+      "severity_score": 22
+    },
+    {
+      "reaction": "OEDEMA",
+      "body_system": "General",
+      "count": 190,
+      "severity_score": 31
+    },
+    {
+      "reaction": "MYALGIA",
+      "body_system": "Musculoskeletal",
+      "count": 185,
+      "severity_score": 28
+    },
+    {
+      "reaction": "URTICARIA",
+      "body_system": "Skin",
+      "count": 178,
+      "severity_score": 36
+    }
+  ]
+}
